@@ -1,0 +1,93 @@
+/* Fondo general con degradado */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #a2d4ff, #f0f6ff);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Contenedor principal (imagen + formulario) */
+.form-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #66f0e2;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 20px;
+    width: 900px;
+}
+
+/* Imagen al costado */
+.form-container img {
+    width: 40%;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* Área del formulario */
+form {
+    width: 55%;
+    background: #f5f988;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+/* Título */
+form h2 {
+    color: #0a5f62;
+    margin-bottom: 20px;
+    font-size: 22px;
+    text-align: center;
+}
+
+/* Etiquetas */
+form label {
+    font-weight: bold;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Inputs y textarea */
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ecfcb2;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Efecto al enfocar */
+form input:focus,
+form textarea:focus {
+    border-color: #1df8e6;
+    box-shadow: 0 0 6px rgba(29,140,248,0.3);
+}
+
+/* Botón */
+form button {
+    width: 100%;
+    padding: 14px;
+    background: #1df8d7;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+/* Hover del botón */
+form button:hover {
+    background: #2cf9cc;
+    transform: scale(1.03);
+}

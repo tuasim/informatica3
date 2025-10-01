@@ -1,0 +1,367 @@
+/* ======== ESTILO GENERAL ======== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f7fdf9;
+  color: #333;
+}
+
+
+/* ======== ENCABEZADO ======== */
+header {
+  background-color: #47c9af; /* Verde agua */
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.logo {
+  width: 80px; /* Tamaño del logo */
+  display: block;
+  margin: 0 auto;
+}
+
+
+/* ======== MENÚ DE NAVEGACIÓN ======== */
+nav {
+  background-color: #ffeb99; /* Amarillo suave */
+  padding: 10px;
+  text-align: center;
+}
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+
+/* ======== CARRUSEL ======== */
+.carousel {
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+}
+.slides img {
+  width: 100%;
+  display: none; /* Solo muestra una imagen a la vez */
+}
+.slides img:first-child {
+  display: block; /* Muestra la primera imagen */
+}
+.controles {
+  text-align: center;
+  margin-top: 10px;
+}
+.dot {
+  height: 15px;
+  width: 15px;
+  margin: 0 5px;
+  display: inline-block;
+  border-radius: 50%;
+  background-color: #ccc;
+}
+
+
+/* ======== SECCIONES ======== */
+section {
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 1000px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+}
+h2 {
+  color: #47c9af;
+}
+
+
+/* ======== SERVICIOS ======== */
+.servicio {
+  border-left: 5px solid #ffeb99;
+  padding: 10px;
+  margin: 10px 0;
+  background: #f9fdfb;
+}
+
+
+.cards-container {
+  display: flex;
+  justify-content: center; /* centra horizontalmente */
+  gap: 20px; /* espacio entre tarjetas */
+  flex-wrap: wrap; /* para que bajen si no entran en la fila */
+}
+
+
+.card {
+  width: 200px; /* ancho fijo para todas las tarjetas */
+  height: 150px; /* ajusta según tu diseño */
+  perspective: 1000px; /* si tenés animación de giro */
+}
+
+
+
+
+.card-front, .card-back {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  background-color: #47c9af;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backface-visibility: hidden;
+  position: absolute;
+  transition: transform 0.6s;
+  text-align: center;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+
+.card-back {
+  background-color: #034d45;
+  transform: rotateY(180deg);
+}
+
+
+.card.flipped .card-front {
+  transform: rotateY(180deg);
+}
+
+
+.card.flipped .card-back {
+  transform: rotateY(0deg);
+}
+
+
+/* ===== FORMULARIO ===== */
+#formulario {
+  display: none; /* Oculto al cargar la página */
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 600px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+
+#formulario h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #47c9af;
+}
+
+
+#formulario form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+#formulario label {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+
+#formulario input,
+#formulario select,
+#formulario button {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+
+#formulario button {
+  background-color: #47c9af;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+
+#formulario button:hover {
+  background-color: #3da890;
+}
+
+
+
+
+/* ======== BOTÓN ======== */
+.boton-turno {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #47c9af;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.boton-turno:hover {
+  background-color: #3ba18c;
+}
+
+
+/* ======== PIE DE PÁGINA ======== */
+.footer {
+  background-color: #47c9af;
+  color: white;
+  text-align: center;
+  width: 100%;
+  padding: 20px 0;   /* en vez de altura fija */
+}
+
+
+.footer-contenedor {
+  display: flex;
+  justify-content: space-between; /* redes a la izq, logo a la der */
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+.footer-redes {
+  display: flex;
+  flex-direction: column; /* redes una debajo de otra */
+  align-items: flex-start; /* alineadas a la izquierda */
+}
+
+
+.footer-redes a {
+  display: flex;
+  align-items: center;
+  margin: 6px 0;
+  color: rgb(29, 31, 31);
+  text-decoration: none;
+  font-size: 1em;
+  transition: color 0.3s;
+}
+
+
+.footer-redes a:hover {
+  color: #e7bb09; /* Amarillo suave */
+}
+
+
+.footer-redes img {
+  width: 22px;  /* tamaño iconos */
+  margin-right: 8px;
+}
+
+
+.footer-logo img {
+  width: 100px;  /* tamaño logo */
+}
+
+
+.footer-bottom {
+  background-color: white; /* franja blanca */
+  text-align: center;
+  padding: 10px;
+  font-size: 0.9em;
+  color: #333;
+  margin-top: 20px;
+}
+.cards-container {
+  display: flex;
+  gap: 20px;
+}
+
+
+.card {
+  width: 200px;
+  height: 150px;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+
+.card-front, .card-back {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  backface-visibility: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  transition: transform 0.6s;
+}
+
+
+.card-front {
+  background: #f1e94b;
+  color: rgb(29, 27, 27);
+}
+
+
+.card-back {
+  background: rgb(57, 242, 180);
+  color: #333;
+  transform: rotateY(180deg);
+}
+
+
+.card:hover .card-front {
+  transform: rotateY(180deg);
+}
+
+
+.card:hover .card-back {
+  transform: rotateY(360deg);
+}
+
+
+/* ======== LOGIN ======== */
+#login {
+  margin: 10px 50px 10 auto;  /* pegado a la derecha */
+  padding: 10px;
+  max-width: 3380px;            /* más ancho para que entren en fila */
+  background: #eded4f;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  display: flex;               /* organizamos horizontalmente */
+  align-items: center;         /* centramos verticalmente */
+  gap: 10px;                   /* espacio entre elementos */
+}
+
+
+#login h2 {
+  color: #47c9af;
+  font-size: 16px;
+  margin-right: 15px;
+}
+
+
+#login input {
+  flex: 1;                     /* que los inputs ocupen espacio disponible */
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+
+#login button {
+  padding: 8px 15px;
+  background-color: #47c9af;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+
+#login button:hover {
+  background-color: #3da890;
+}
